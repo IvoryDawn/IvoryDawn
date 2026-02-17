@@ -1,16 +1,18 @@
-## Hi there 👋
+## 🚀 **Welcome to my GitHub!**
 
-<!--
-**IvoryDawn/IvoryDawn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![GitHub: IvoryDawn](https://img.shields.io/badge/GitHub-Ivory-Dawn-blue?style=for-the-badge&logo=github)](https://github.com/IvoryDawn)
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## **About**
+- 👋 Hi, I’m @Divyanshi (IvoryDawn)
+- 👀 I’m interested in Python, ML, Java
+- 🎓 AI and Machine Learning enthusiast
+- 🌱 I’m currently learning ML
+- 💞️ I’m looking to collaborate with different and unique projects and expand my network 
+- 📫 How to reach me 15divyanshi20@gmail.com
+- ⚡ Fun fact: I often listen to melancholic tunes when I need to reflect or gather my thoughts
+
+### 🌐 [LinkedIn Profile - Divyanshi Sharma](https://www.linkedin.com/in/divyanshisharma15/)
+### 🏆 [CodeChef Profile - petal breeze](https://www.codechef.com/users/petalbreeze)
+### 🧩 [LeetCode Profile - doodle bug](https://leetcode.com/u/doodle_bug/)
